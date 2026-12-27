@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لولتي ❤️</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, #79152f 0%, transparent 45%),
+    linear-gradient(145deg, #100008, #310013, #16000b);
+  color: #fff0f4;
+  font-family: Tahoma, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: 25px 15px;
+}
+
+.container {
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+  background: linear-gradient(145deg,
+    rgba(255,255,255,0.12),
+    rgba(255,255,255,0.035));
+  border: 1px solid rgba(255,182,201,0.4);
+  border-radius: 28px;
+  padding: 35px 25px;
+  box-shadow:
+    0 0 35px rgba(255,20,90,0.18),
+    inset 0 0 25px rgba(255,255,255,0.03);
+  backdrop-filter: blur(15px);
+  position: relative;
+  z-index: 2;
+  animation: appear 1.2s ease;
+}
+
+h1 {
+  color: #ffb6c9;
+  font-size: 36px;
+  text-shadow: 0 0 18px rgba(255,100,150,0.6);
+  margin-bottom: 25px;
+}
+
+p {
+  line-height: 2.1;
+  font-size: 18px;
+  color: #ffe5ed;
+}
+
+input {
+  padding: 15px;
+  border-radius: 15px;
+  border: 1px solid #ff9bb8;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  text-align: center;
+  font-size: 18px;
+  width: 80%;
+  margin: 18px 0;
+  outline: none;
+}
+
+input::placeholder {
+  color: #ffd0df;
+}
+
+button {
+  padding: 14px 35px;
+  border: 1px solid #ffb6c9;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ff477e, #a90042);
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 5px 22px rgba(255,30,100,0.3);
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 25px #ff477e;
+}
+
+#letter {
+  display: none;
+  text-align: right;
+  animation: letterAppear 2s ease forwards;
+}
+
+@keyframes letterAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#letter h1 {
+  text-align: center;
+}
+
+#letter p {
+  font-size: 19px;
+  line-height: 2.2;
+}
+
+.ending {
+  text-align: center;
+  color: #ffb6d0;
+  font-size: 32px;
+  font-weight: bold;
+  text-shadow:
+    0 0 10px #ff477e,
+    0 0 25px #ff477e,
+    0 0 40px #ff1744;
+  margin-top: 30px;
+  animation: loveGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes loveGlow {
+  from {
+    text-shadow: 0 0 8px #ff477e;
+    transform: scale(1);
+  }
+  to {
+    text-shadow: 0 0 25px #ff1744;
+    transform: scale(1.05);
+  }
+}
+
+.fall {
+  position: fixed;
+  top: -30px;
+  z-index: 1;
+  pointer-events: none;
+  animation: falling linear forwards;
+}
+
+@keyframes falling {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 28px 18px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  #letter p {
+    font-size: 17px
+  }
+}
+  </style>
+</head>
+
+
+<body>
+
+<div class="container" id="lock">
+  <h1>لولتي ❤️</h1>
+  <p>في حاجة جميلة مستنياكي...</p>
+  <p>اكتبي الباسورد وافتحي مفاجأتك ❤️</p>
+  <input type="password" id="password" placeholder="اكتبي الباسورد">
+  <br>
+  <button onclick="unlock()">افتحي هديتك ❤️</button>
+  <p id="error"></p>
+</div>
+
+<div class="container" id="letter">
+  <h1>لولتي ❤️</h1>
+
+  <p>
+    عارفة، يمكن مش بعرف أعبّر دايمًا عن كل اللي جوايا،
+    ومهما اتكلمت هيفضل في كلام كتير مش عارف أوصفه.
+    <br><br>
+
+    بس الحقيقة إن وجودك في حياتي بقى حاجة جميلة،
+    وإن ليكي مكانة خاصة عندي مش شبه أي حد.
+    <br><br>
+
+    بحب تفاصيلك الصغيرة قبل الكبيرة، ضحكتك، كلامك،
+    طريقتك، وحتى الحاجات اللي يمكن إنتِ مش واخدة بالك منها،
+    أنا باخد بالي منها وبفتكرها.
+    <br><br>
+
+    يمكن أبسط حاجة منك تقدر تفرّحني،
+    ويمكن كلمة منك تفضل في بالي طول اليوم.
+    <br><br>
+
+    أنا مش عايز منك غير إنك تكوني مبسوطة،
+    وتفضلي دايمًا بتضحكي، وإن الأيام تكون حنينة عليكي
+    قد ما أتمنى.
+    <br><br>
+
+    ولو ليا أمنية، فهي إنك تفضلي عارفة إن في حد
+    شايفك جميلة بكل تفاصيلك، ومقدّر وجودك،
+    وبيفرح لمجرد إنك موجودة.
+    <br><br>
+
+    مش كل الكلام بيتقال، ومش كل الإحساس بيتوصف،
+    بس فيه حاجة واحدة أحبك تعرفيها...
+  </p>
+
+  <div class="ending">
+    إنتِ غالية عندي أوي يا لولتي، وبحبك ❤️
+  </div>
+</div>
+
+<script>
+function unlock() {
+  let pass = document.getElementById("password").value;
+
+  if (pass === "1234") {
+    document.getElementById("lock").style.display = "none";
+    document.getElementById("letter").style.display = "block";
+
+    setInterval(() => {
+      const item = document.createElement("div");
+      item.className = "fall";
+      item.innerHTML = Math.random() > 0.5 ? "❤️" : "🌹";
+      item.style.left = Math.random() * 100 + "vw";
+      item.style.fontSize = (18 + Math.random() * 20) + "px";
+      item.style.animationDuration = (4 + Math.random() * 4) + "s";
+      document.body.appendChild(item);
+
+      setTimeout(() => item.remove(), 8000);
+    }, 300);
+  } else {
+    document.getElementById("error").innerText = "الباسورد مش صح يا لولتي ❤️";
+  }
+}
+</script>
+
+</body>
+</html>
